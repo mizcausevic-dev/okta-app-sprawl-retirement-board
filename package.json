@@ -1,0 +1,23 @@
+{
+  "name": "okta-app-sprawl-retirement-board",
+  "version": "1.0.0",
+  "description": "Okta App Sprawl Retirement Board turns Okta signals into board-ready risk, savings, and investment decisions.",
+  "type": "module",
+  "license": "MIT",
+  "author": "mizcausevic-dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mizcausevic-dev/okta-app-sprawl-retirement-board.git"
+  },
+  "keywords": ["okta","identity-cost-and-risk","kinetic-gain","executive-intelligence","risk-scoring"],
+  "bin": {
+    "okta-app-sprawl-retirement-board": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
